@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.52"
+  version: "0.7.53"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/deepagents/deepagents-${{ version }}.tar.gz
-  sha256: cfe14b43c049eeaf01aaeed869007325ecb527c84f1587696976e140b7118141
+  sha256: cb3bfe77fb450c1d4fd1b613393478946690729bb27538504279d3d462a18933
 
 build:
   number: 0
