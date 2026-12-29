@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.57"
+  version: "0.7.58"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/deepagents/deepagents-${{ version }}.tar.gz
-  sha256: 43313a5dcd5d53e32a1f1e631f83f605daa0311e87e8b56ba80eede5e88e3c91
+  sha256: a295204380a4aa9763bc6c4d61c4c2a45a313e55d3b0bc01d4425a0f99d07bb2
 
 build:
   number: 0
@@ -32,7 +32,8 @@ requirements:
     - langchain-google-genai >=4.4.3,<5.0.0
     - langgraph >=1.3.6,<2.0.0
     - packaging >=23.2
-    - wcmatch >=11.0,<12.0
+    - wcmatch >=13.0
+    - bracex >=3.2.3
 tests:
   - python:
       imports:
